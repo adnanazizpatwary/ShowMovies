@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    tools:context=".MainActivity">
+
+   <EditText
+       android:id="@+id/nameET"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:hint="Enter Movie Name"
+       android:textSize="20sp"
+       android:textColor="@color/lightblue"
+       />
+    <EditText
+        android:id="@+id/yearET"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Movie Name"
+        android:textSize="20sp"
+        android:textColor="@color/lightblue"
+        />
+    <Button
+        android:id="@+id/AddM"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="80dp"
+        android:text="AddMovie"
+        android:onClick="AddMovies"/>
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Show Movies"
+        android:onClick="showmovies"/>
+
+</LinearLayout>

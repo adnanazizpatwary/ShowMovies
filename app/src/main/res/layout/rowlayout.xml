@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:id="@+id/movieId"
+        android:layout_width="40dp"
+        android:layout_height="80dp"
+        android:text="1"
+        android:textSize="28sp"
+        android:textStyle="bold"/>
+    <ImageView
+        android:id="@+id/movieImage"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginStart="10dp"
+        android:layout_toRightOf="@id/movieId"
+        android:src="@mipmap/ic_launcher"
+        />
+    <TextView
+        android:id="@+id/movieName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Movie Name"
+        android:textSize="20sp"
+        android:textColor="@color/lightblue"
+        android:layout_toRightOf="@id/movieImage"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="10dp"/>
+    <TextView
+        android:id="@+id/movieYear"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Release Year"
+        android:textColor="@color/lightblue"
+        android:textSize="20sp"
+        android:layout_toRightOf="@id/movieImage"
+        android:layout_below="@id/movieName"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="10dp"/>
+
+
+
+</RelativeLayout>
